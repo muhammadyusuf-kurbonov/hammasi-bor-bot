@@ -15,7 +15,7 @@
   },
   "keywords": ["telegram", "bot", "tracking", "shipment", "supply"],
   "author": "",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "private": true,
   "devDependencies": {
     "@types/bun": "latest"
